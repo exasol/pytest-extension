@@ -15,7 +15,7 @@ classifiers = [
 dependencies = [
     "pytest>=7,<10",
     "pytest-exasol-backend>=1.1,<2",
-    "pyexasol>=1.0.0,<3",
+    "pyexasol>=1.0.0,<5",
     "exasol-python-extension-common>=1,<2",
     "exasol-saas-api>=2.3,<3",
 ]
@@ -25,7 +25,7 @@ ext = "exasol.pytest_extension"
 
 [dependency-groups]
 dev = [
-    "exasol-toolbox>=13.0.0,<14",
+    "exasol-toolbox>=14.0.1, <15",
     "exasol-bucketfs>=1.0.0",
     "click>=8.1.7,<9",
 ]
