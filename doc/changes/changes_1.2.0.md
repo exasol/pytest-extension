@@ -2,7 +2,7 @@
 
 ## Summary
 
-This release switches to [Trusted Publishing](https://docs.pypi.org/trusted-publishers/).
+This release limits the minimum Python version to 3.11.5 and switches to [Trusted Publishing](https://docs.pypi.org/trusted-publishers/).
 
 ## Security Issues
 
