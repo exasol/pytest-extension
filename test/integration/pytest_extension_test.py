@@ -110,7 +110,8 @@ def test_extension_all_backends(pytester):
     """)
     pytester.makepyfile(test_code)
     # See https://github.com/exasol/pytest-extension/issues/49:
-    # Replace BACKEND_ONPREM by BACKEND_ALL:
+    # Replace BACKEND_ONPREM by BACKEND_ALL
+    # and (passed=12, skipped=0)
     result = pytester.runpytest("-s", BACKEND_OPTION, BACKEND_ONPREM)
     assert result.ret == pytest.ExitCode.OK
-    result.assert_outcomes(passed=12, skipped=0)
+    result.assert_outcomes(passed=6, skipped=6)
