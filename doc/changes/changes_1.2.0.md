@@ -4,6 +4,8 @@
 
 This release limits the minimum Python version to 3.11.5 and switches to [Trusted Publishing](https://docs.pypi.org/trusted-publishers/).
 
+The release temporarily disables integration tests with SaaS backend, see ticket #49 for details and future mitigation.
+
 ## Security Issues
 
 This release fixes vulnerabilities by updating dependencies:
