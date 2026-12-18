@@ -2,7 +2,7 @@ from textwrap import dedent
 
 import pytest
 from exasol.pytest_backend import (
-    BACKEND_ALL,
+    BACKEND_ONPREM,
     BACKEND_OPTION,
 )
 
@@ -109,6 +109,8 @@ def test_extension_all_backends(pytester):
             validate_cli_args(backend, bucketfs_cli_args, StdTags.BFS, validate_bucketfs_std_params)       
     """)
     pytester.makepyfile(test_code)
-    result = pytester.runpytest("-s", BACKEND_OPTION, BACKEND_ALL)
+    # See https://github.com/exasol/pytest-extension/issues/49:
+    # Replace BACKEND_ONPREM by BACKEND_ALL:
+    result = pytester.runpytest("-s", BACKEND_OPTION, BACKEND_ONPREM)
     assert result.ret == pytest.ExitCode.OK
     result.assert_outcomes(passed=12, skipped=0)
